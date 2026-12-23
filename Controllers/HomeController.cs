@@ -1,8 +1,8 @@
 using Microsoft.AspNetCore.Mvc;
-using Muhammad_Haseeb_PMS_MVC_Lab_9.Models;
+using Zahid_Naseer_PMS_MVC_Lab_9.Models;
 using System.Diagnostics;
 
-namespace Muhammad_Haseeb_PMS_MVC_Lab_9.Controllers
+namespace Zahid_Naseer_PMS_MVC_Lab_9.Controllers
 {
     public class HomeController : Controller
     {

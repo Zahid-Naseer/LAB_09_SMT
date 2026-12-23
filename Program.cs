@@ -1,4 +1,4 @@
-using Muhammad_Haseeb_PMS_MVC_Lab_9.Data;
+using Zahid_Naseer_PMS_MVC_Lab_9.Data;
 
 var builder = WebApplication.CreateBuilder(args);
 

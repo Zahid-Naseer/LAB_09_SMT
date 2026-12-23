@@ -1,8 +1,8 @@
-﻿using Microsoft.Data.SqlClient;
-using Muhammad_Haseeb_PMS_MVC_Lab_9.Models;
+using Microsoft.Data.SqlClient;
+using Zahid_Naseer_PMS_MVC_Lab_9.Models;
 using System.Data;
 
-namespace Muhammad_Haseeb_PMS_MVC_Lab_9.Data
+namespace Zahid_Naseer_PMS_MVC_Lab_9.Data
 {
     public class ProductRepository
     {

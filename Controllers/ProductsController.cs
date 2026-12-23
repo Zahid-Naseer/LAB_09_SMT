@@ -1,8 +1,8 @@
-﻿using Microsoft.AspNetCore.Mvc;
-using Muhammad_Haseeb_PMS_MVC_Lab_9.Data;
-using Muhammad_Haseeb_PMS_MVC_Lab_9.Models;
+using Microsoft.AspNetCore.Mvc;
+using Zahid_Naseer_PMS_MVC_Lab_9.Data;
+using Zahid_Naseer_PMS_MVC_Lab_9.Models;
 
-namespace Muhammad_Haseeb_PMS_MVC_Lab_9.Controllers
+namespace Zahid_Naseer_PMS_MVC_Lab_9.Controllers
 {
     public class ProductsController : Controller
     {
